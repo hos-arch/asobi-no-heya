@@ -28,7 +28,7 @@
 | desc | 一行の短い説明（支援者向け） |
 | url | 公開アドレス。空なら About の Website を使う |
 | order | 並び順だけに使う数（画面には出ない）。例 `[7, 2]` |
-| icon | 絵の名前（oto, te, hako, sasu, hame, kaku, kiru, oru, kumitate, mihon, kao, moji）。ないときは星の絵 |
+| icon | 絵の名前（oto, te, hako, sasu, hame, kaku, kiru, oru, kumitate, mihon, kao, moji, ugoku）。ないときは星の絵 |
 | thumb | 画像を使うとき、リポジトリの中の場所（例 `thumb.png`）。空なら icon の絵 |
 | group | `main`（上の並び）／ `other`（下の「ほかの あそび」） |
 | hidden | `true` で一覧から隠す（作りかけのとき） |
@@ -50,6 +50,7 @@
 | 11 | くみたて あそび | [7, 1, 1] |
 | 12 | みほん くみたて あそび | [7, 1, 2] |
 | 13 | かお からだ あそび | [7, 2] |
+| 14 | うごく あそび | [8] |
 
 数字は、参考書籍の項目の番号です（画面には出ません）。新しいアプリも、この番号に当てはめます。
 
