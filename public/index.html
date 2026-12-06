@@ -145,6 +145,7 @@
     { id:"mane-asobi", url:at("mane-asobi"),           title:"まねっこ あそび",        desc:"画面の人のポーズを、大人と並んで一緒にまねする。", order:[9,3],   icon:"mane" },
     { id:"taiso-asobi", url:at("taiso-asobi"),         title:"たいそう あそび",        desc:"曲に合わせて、画面の人と一緒に体をうごかす。",    order:[9,4],   icon:"taiso" },
     { id:"circuit-asobi", url:at("circuit-asobi"),       title:"サーキット あそび",      desc:"遊具に合う動きを画面で確かめてから、本物の遊具へ。", order:[10],    icon:"circuit" },
+    { id:"sagasu-asobi", url:at("sagasu-asobi"),         title:"さがす あそび",          desc:"コップや布の下に隠された物を、目で追って探す。",    order:[11],    icon:"sagasu" },
     // ここから下は「ほかの あそび」（段階の並びには入れない）
     { id:"moji-asobi", url:at("moji-asobi"),           title:"もじ あそび",            desc:"ひらがな・カタカナを、書き順どおりに指でなぞる。", order:[1],     icon:"moji", group:"other" },
     { id:"balance-asobi", url:at("balance-asobi"),       title:"バランス あそび",        desc:"平均台・ひも・坂・階段・トンネル・マット・跳びおりを、かたむきやボタンで。", order:[2],     icon:"balance", group:"other" }
@@ -288,6 +289,13 @@
       <circle cx="70" cy="34" r="9" fill="#f6d7b8" ${S}/>
       <circle cx="67" cy="33" r="1.6" fill="${INK}"/><circle cx="73" cy="33" r="1.6" fill="${INK}"/>
       <path d="M70 43v16M70 48l-14 2M70 48l14 2M70 59l-6 14M70 59l6 14" fill="none" ${S}/>`},
+    sagasu:{tint:"#e6f1e3", svg:`
+      <path d="M8 100h104" stroke="#9dbf80" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="60" cy="84" r="9" fill="#f2c76b" ${S}/>
+      <path d="M16 100l8-26h24l8 26z" fill="#b6a2d8" ${S}/>
+      <path d="M44 100l8-26h24l8 26z" fill="#eaa7b8" ${S}/>
+      <path d="M72 100l8-26h24l8 26z" fill="#8fbf8a" ${S}/>
+      <path d="M96 22l3 6 6 1-4 4 1 6-6-3-6 3 1-6-4-4 6-1z" fill="#f2c76b" ${S}/>`},
     balance:{tint:"#f7ecd9", svg:`
       <path d="M8 100h104" stroke="#9dbf80" stroke-width="5" stroke-linecap="round"/>
       <path d="M18 84h84" stroke="#d7a868" stroke-width="8" stroke-linecap="round"/>
