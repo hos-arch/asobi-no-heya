@@ -147,6 +147,7 @@
     { id:"circuit-asobi", url:at("circuit-asobi"),       title:"サーキット あそび",      desc:"遊具に合う動きを画面で確かめてから、本物の遊具へ。", order:[10],    icon:"circuit" },
     { id:"sagasu-asobi", url:at("sagasu-asobi"),         title:"さがす あそび",          desc:"コップや布の下に隠された物を、目で追って探す。",    order:[11],    icon:"sagasu" },
     { id:"toru-asobi", url:at("toru-asobi"),           title:"とる あそび",            desc:"手の届かない物を、いすやひも、回り道で取る。",       order:[12],    icon:"toru" },
+    { id:"yubisashi-asobi", url:at("yubisashi-asobi"), title:"ゆびさし あそび",      desc:"大人が指さした物や場所に気づいて、選ぶ。",          order:[13],    icon:"yubisashi" },
     // ここから下は「ほかの あそび」（段階の並びには入れない）
     { id:"moji-asobi", url:at("moji-asobi"),           title:"もじ あそび",            desc:"ひらがな・カタカナを、書き順どおりに指でなぞる。", order:[1],     icon:"moji", group:"other" },
     { id:"balance-asobi", url:at("balance-asobi"),       title:"バランス あそび",        desc:"平均台・ひも・坂・階段・トンネル・マット・跳びおりを、かたむきやボタンで。", order:[2],     icon:"balance", group:"other" }
@@ -307,6 +308,15 @@
       <circle cx="48" cy="30" r="9" fill="#f6d7b8" ${S}/>
       <circle cx="46" cy="29" r="1.6" fill="${INK}"/><circle cx="52" cy="29" r="1.6" fill="${INK}"/>
       <path d="M48 39v23M48 46l22-7M48 46l-11 11M48 62l-6 18M48 62l7 18" fill="none" ${S}/>`},
+    yubisashi:{tint:"#e8f0f8", svg:`
+      <path d="M8 104h104" stroke="#9dbf80" stroke-width="5" stroke-linecap="round"/>
+      <path d="M76 82v20M106 82v20" fill="none" stroke="#c99d70" stroke-width="6" stroke-linecap="round"/>
+      <rect x="68" y="74" width="46" height="9" rx="4" fill="#d7a868" ${S}/>
+      <circle cx="91" cy="58" r="15" fill="#8fc0e2" ${S}/>
+      <path d="M77 55q14 12 28 0" fill="none" stroke="#f2c76b" stroke-width="5" stroke-linecap="round"/>
+      <path d="M4 26l22 8-8 21-14-5z" fill="#d9c39a" ${S}/>
+      <path d="M25 36q8-5 16-1l25 10q5 3 3 7t-8 2l-13-4q3 4 0 7 1 5-4 6-2 4-8 2l-17-9z" fill="#f6d7b8" ${S}/>
+      <path d="M48 50l-9-3M48 57l-10-4M44 63l-8-4" fill="none" ${S}/>`},
     balance:{tint:"#f7ecd9", svg:`
       <path d="M8 100h104" stroke="#9dbf80" stroke-width="5" stroke-linecap="round"/>
       <path d="M18 84h84" stroke="#d7a868" stroke-width="8" stroke-linecap="round"/>
